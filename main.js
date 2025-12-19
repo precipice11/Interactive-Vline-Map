@@ -49,7 +49,10 @@ fetch("lines.json")
           fillColor: color,
           fillOpacity: 1
         })
-        .bindPopup(`<b>${stop.name}</b><br>${line.name}`)
+        .bindPopup(`<b>${stop.name}</b>/${line.name}
+            <br>
+            <hr>
+        Estimated time from CBD: <b>${stop.minutes}</b> Minutes`)
         .addTo(map);
       });
 

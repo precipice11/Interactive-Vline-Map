@@ -3,159 +3,159 @@
     {
       "name": "Bendigo line",
       "stops": [
-        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691},
-        {"name": "Footscray", "lat": -37.798, "lon": 144.899},
-        {"name": "Sunshine", "lat": -37.781, "lon": 144.832},
-        {"name": "Watergardens", "lat": -37.7010, "lon": 144.7740},
-        {"name": "Sunbury", "lat": -37.57914, "lon": 144.72798},
-        {"name": "Clarkefield", "lat": -37.483497, "lon": 144.745368},
-        {"name": "Riddells Creek", "lat": -37.465127, "lon": 144.679828},
-        {"name": "Gisborne", "lat": -37.458825, "lon": 144.598718},
-        {"name": "Macedon", "lat": -37.423577, "lon": 144.561397},
-        {"name": "Woodend", "lat": -37.358803, "lon": 144.525893},
-        {"name": "Kyneton", "lat": -37.258277, "lon": 144.450602},
-        {"name": "Malmsbury", "lat": -37.189744, "lon": 144.375325},
-        {"name": "Castlemaine", "lat": -37.062836, "lon": 144.213801},
-        {"name": "Kangaroo Flat", "lat": -36.794838, "lon": 144.248993},
-        {"name": "Bendigo", "lat": -36.765673, "lon": 144.283012}
+        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691, "minutes": 0},
+        {"name": "Footscray", "lat": -37.798, "lon": 144.899, "minutes": 8},
+        {"name": "Sunshine", "lat": -37.781, "lon": 144.832, "minutes": 13},
+        {"name": "Watergardens", "lat": -37.7010, "lon": 144.7740, "minutes": 30},
+        {"name": "Sunbury", "lat": -37.57914, "lon": 144.72798, "minutes": 30},
+        {"name": "Clarkefield", "lat": -37.483497, "lon": 144.745368, "minutes": 38},
+        {"name": "Riddells Creek", "lat": -37.465127, "lon": 144.679828, "minutes": 43},
+        {"name": "Gisborne", "lat": -37.458825, "lon": 144.598718, "minutes": 49},
+        {"name": "Macedon", "lat": -37.423577, "lon": 144.561397, "minutes": 54},
+        {"name": "Woodend", "lat": -37.358803, "lon": 144.525893, "minutes": 61},
+        {"name": "Kyneton", "lat": -37.258277, "lon": 144.450602, "minutes": 70},
+        {"name": "Malmsbury", "lat": -37.189744, "lon": 144.375325, "minutes": 76},
+        {"name": "Castlemaine", "lat": -37.062836, "lon": 144.213801, "minutes": 89},
+        {"name": "Kangaroo Flat", "lat": -36.794838, "lon": 144.248993, "minutes": 108},
+        {"name": "Bendigo", "lat": -36.765673, "lon": 144.283012, "minutes": 115}
       ]
     },
     {
       "name": "Echuca line",
       "stops": [
-        {"name": "Goornong", "lat": -36.615181, "lon": 144.503478},
-        {"name": "Elmore", "lat": -36.495017, "lon": 144.607753},
-        {"name": "Rochester", "lat": -36.362363, "lon": 144.698683},
-        {"name": "Echuca", "lat": -36.130985, "lon": 144.753463}
+        {"name": "Goornong", "lat": -36.615181, "lon": 144.503478, "minutes": 155},
+        {"name": "Elmore", "lat": -36.495017, "lon": 144.607753, "minutes": 172},
+        {"name": "Rochester", "lat": -36.362363, "lon": 144.698683, "minutes": 190},
+        {"name": "Echuca", "lat": -36.130985, "lon": 144.753463, "minutes": 220}
       ]
     },
     {
       "name": "Swan Hill line",
       "stops": [
-        {"name": "Raywood", "lat": -36.531956, "lon": 144.201158},
-        {"name": "Dingee", "lat": -36.369235, "lon": 144.23112},
-        {"name": "Pyramid", "lat": -36.053113, "lon": 144.11313},
-        {"name": "Kerang", "lat": -35.733123, "lon": 143.92443},
-        {"name": "Swan Hill", "lat": -35.341113, "lon": 143.562347}
+        {"name": "Raywood", "lat": -36.531956, "lon": 144.201158, "minutes": 145},
+        {"name": "Dingee", "lat": -36.369235, "lon": 144.23112, "minutes": 168},
+        {"name": "Pyramid", "lat": -36.053113, "lon": 144.11313, "minutes": 205},
+        {"name": "Kerang", "lat": -35.733123, "lon": 143.92443, "minutes": 245},
+        {"name": "Swan Hill", "lat": -35.341113, "lon": 143.562347, "minutes": 295}
       ]
     },
     {
       "name": "Seymour line",
       "stops": [
-        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691},
-        { "name": "North Melbourne", "lat": -37.8067, "lon": 144.9417 },
-        { "name": "Essendon", "lat": -37.7560, "lon": 144.9190 },
-        {"name": "Broadmeadows", "lat": -37.686, "lon": 144.919},
-        {"name": "Craigieburn", "lat": -37.616, "lon": 144.949}, 
-        {"name": "Donnybrook", "lat": -37.542571, "lon": 144.96955},
-        {"name": "Wallan", "lat": -37.416534, "lon": 145.005354},
-        {"name": "Heathcote Junction", "lat": -37.371709, "lon": 145.028202},
-        {"name": "Wandong", "lat": -37.354676, "lon": 145.026414},
-        {"name": "Kilmore East", "lat": -37.293208, "lon": 144.983565},
-        {"name": "Broadford", "lat": -37.207202, "lon": 145.043009},
-        {"name": "Tallarook", "lat": -37.092332, "lon": 145.103002},
-        {"name": "Seymour", "lat": -37.024725, "lon": 145.137733}
+        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691, "minutes": 0},
+        {"name": "North Melbourne", "lat": -37.8067, "lon": 144.9417, "minutes": 5},
+        {"name": "Essendon", "lat": -37.7560, "lon": 144.9190, "minutes": 13},
+        {"name": "Broadmeadows", "lat": -37.686, "lon": 144.919, "minutes": 21},
+        {"name": "Craigieburn", "lat": -37.616, "lon": 144.949, "minutes": 29},
+        {"name": "Donnybrook", "lat": -37.542571, "lon": 144.96955, "minutes": 35},
+        {"name": "Wallan", "lat": -37.416534, "lon": 145.005354, "minutes": 44},
+        {"name": "Heathcote Junction", "lat": -37.371709, "lon": 145.028202, "minutes": 49},
+        {"name": "Wandong", "lat": -37.354676, "lon": 145.026414, "minutes": 52},
+        {"name": "Kilmore East", "lat": -37.293208, "lon": 144.983565, "minutes": 58},
+        {"name": "Broadford", "lat": -37.207202, "lon": 145.043009, "minutes": 66},
+        {"name": "Tallarook", "lat": -37.092332, "lon": 145.103002, "minutes": 76},
+        {"name": "Seymour", "lat": -37.024725, "lon": 145.137733, "minutes": 84}
       ]
     },
     {
       "name": "Albury line",
       "stops": [
-        {"name": "Seymour", "lat": -37.024725, "lon": 145.137733},
-        {"name": "Avenel", "lat": -36.893644, "lon": 145.229517},
-        {"name": "Euroa", "lat": -36.749135, "lon": 145.568086},
-        {"name": "Violet Town", "lat": -36.638817, "lon": 145.715926},
-        {"name": "Benalla", "lat": -36.544549, "lon": 145.983914},
-        {"name": "Wangaratta", "lat": -36.355102, "lon": 146.317041},
-        {"name": "Springhurst", "lat": -36.185894, "lon": 146.470421},
-        {"name": "Chiltern", "lat": -36.155634, "lon": 146.61138},
-        {"name": "Wodonga", "lat": -36.105829, "lon": 146.871267},
-        {"name": "Albury", "lat": -36.084263, "lon": 146.924518}
+        {"name": "Seymour", "lat": -37.024725, "lon": 145.137733, "minutes": 84},
+        {"name": "Avenel", "lat": -36.893644, "lon": 145.229517, "minutes": 110},
+        {"name": "Euroa", "lat": -36.749135, "lon": 145.568086, "minutes": 135},
+        {"name": "Violet Town", "lat": -36.638817, "lon": 145.715926, "minutes": 155},
+        {"name": "Benalla", "lat": -36.544549, "lon": 145.983914, "minutes": 175},
+        {"name": "Wangaratta", "lat": -36.355102, "lon": 146.317041, "minutes": 210},
+        {"name": "Springhurst", "lat": -36.185894, "lon": 146.470421, "minutes": 235},
+        {"name": "Chiltern", "lat": -36.155634, "lon": 146.61138, "minutes": 250},
+        {"name": "Wodonga", "lat": -36.105829, "lon": 146.871267, "minutes": 275},
+        {"name": "Albury", "lat": -36.084263, "lon": 146.924518, "minutes": 285}
       ]
     },
     {
       "name": "Shepparton line",
       "stops": [
-        {"name": "Seymour", "lat": -37.024725, "lon": 145.137733},
-        {"name": "Nagambie", "lat": -36.78546, "lon": 145.160358},
-        {"name": "Murchison East", "lat": -36.61315, "lon": 145.24064},
-        {"name": "Mooroopna", "lat": -36.399127, "lon": 145.358217},
-        {"name": "Shepparton", "lat": -36.383795, "lon": 145.4065}
+        {"name": "Seymour", "lat": -37.024725, "lon": 145.137733, "minutes": 84},
+        {"name": "Nagambie", "lat": -36.78546, "lon": 145.160358, "minutes": 115},
+        {"name": "Murchison East", "lat": -36.61315, "lon": 145.24064, "minutes": 135},
+        {"name": "Mooroopna", "lat": -36.399127, "lon": 145.358217, "minutes": 170},
+        {"name": "Shepparton", "lat": -36.383795, "lon": 145.4065, "minutes": 178}
       ]
     },
     {
       "name": "Traralgon line",
       "stops": [
-        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691},
-        { "name": "Flinders Street", "lat": -37.8183, "lon": 144.9671 },
-        {"name": "Richmond", "lat": -37.825, "lon": 144.993},
-        {"name": "Caulfield", "lat": -37.876, "lon": 145.033},
-        {"name": "Clayton", "lat": -37.915, "lon": 145.135},
-        {"name": "Dandenong", "lat": -37.987, "lon": 145.214},
-        {"name": "Pakenham", "lat": -38.073, "lon": 145.476},
-        {"name": "Nar Nar Goon", "lat": -38.08159, "lon": 145.57167},
-        {"name": "Tynong", "lat": -38.084994, "lon": 145.628231},
-        {"name": "Garfield", "lat": -38.09103, "lon": 145.67422},
-        {"name": "Bunyip", "lat": -38.09911, "lon": 145.720762},
-        {"name": "Longwarry", "lat": -38.110992, "lon": 145.76686},
-        {"name": "Drouin", "lat": -38.136453, "lon": 145.855943},
-        {"name": "Warragul", "lat": -38.165227, "lon": 145.932675},
-        {"name": "Yarragon", "lat": -38.203155, "lon": 146.063065},
-        {"name": "Trafalgar", "lat": -38.207239, "lon": 146.15477},
-        {"name": "Moe", "lat": -38.176907, "lon": 146.260574},
-        {"name": "Morwell", "lat": -38.236723, "lon": 146.396752},
-        {"name": "Traralgon", "lat": -38.198889, "lon": 146.537884}
+        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691, "minutes": 0},
+        {"name": "Flinders Street", "lat": -37.8183, "lon": 144.9671, "minutes": 5},
+        {"name": "Richmond", "lat": -37.825, "lon": 144.993, "minutes": 9},
+        {"name": "Caulfield", "lat": -37.876, "lon": 145.033, "minutes": 18},
+        {"name": "Clayton", "lat": -37.915, "lon": 145.135, "minutes": 30},
+        {"name": "Dandenong", "lat": -37.987, "lon": 145.214, "minutes": 46},
+        {"name": "Pakenham", "lat": -38.073, "lon": 145.476, "minutes": 71},
+        {"name": "Nar Nar Goon", "lat": -38.08159, "lon": 145.57167, "minutes": 76},
+        {"name": "Tynong", "lat": -38.084994, "lon": 145.628231, "minutes": 81},
+        {"name": "Garfield", "lat": -38.09103, "lon": 145.67422, "minutes": 85},
+        {"name": "Bunyip", "lat": -38.09911, "lon": 145.720762, "minutes": 89},
+        {"name": "Longwarry", "lat": -38.110992, "lon": 145.76686, "minutes": 93},
+        {"name": "Drouin", "lat": -38.136453, "lon": 145.855943, "minutes": 100},
+        {"name": "Warragul", "lat": -38.165227, "lon": 145.932675, "minutes": 106},
+        {"name": "Yarragon", "lat": -38.203155, "lon": 146.063065, "minutes": 114},
+        {"name": "Trafalgar", "lat": -38.207239, "lon": 146.15477, "minutes": 120},
+        {"name": "Moe", "lat": -38.176907, "lon": 146.260574, "minutes": 127},
+        {"name": "Morwell", "lat": -38.236723, "lon": 146.396752, "minutes": 140},
+        {"name": "Traralgon", "lat": -38.198889, "lon": 146.537884, "minutes": 153}
       ]
     },
     {
       "name": "Bairnsdale line",
       "stops": [
-        {"name": "Traralgon", "lat": -38.198889, "lon": 146.537884},
-        {"name": "Rosedale", "lat": -38.156403, "lon": 146.786965},
-        {"name": "Sale", "lat": -38.103105, "lon": 147.054802},
-        {"name": "Stratford", "lat": -37.967047, "lon": 147.081468},
-        {"name": "Bairnsdale", "lat": -37.828717, "lon": 147.627615}
+        {"name": "Traralgon", "lat": -38.198889, "lon": 146.537884, "minutes": 153},
+        {"name": "Rosedale", "lat": -38.156403, "lon": 146.786965, "minutes": 185},
+        {"name": "Sale", "lat": -38.103105, "lon": 147.054802, "minutes": 210},
+        {"name": "Stratford", "lat": -37.967047, "lon": 147.081468, "minutes": 240},
+        {"name": "Bairnsdale", "lat": -37.828717, "lon": 147.627615, "minutes": 285}
       ]
     },
     {
       "name": "Ballarat line",
       "stops": [
-        {"name": "Sunshine", "lat": -37.781, "lon": 144.832},
-        {"name": "Ardeer", "lat": -37.783063, "lon": 144.802193},
-        {"name": "Deer Park", "lat": -37.77776, "lon": 144.772307},
-        {"name": "Caroline Springs", "lat": -37.766144, "lon": 144.735748},
-        {"name": "Rockbank", "lat": -37.729258, "lon": 144.65063},
-        {"name": "Cobblebank", "lat": -37.712542, "lon": 144.604103},
-        {"name": "Melton", "lat": -37.703362, "lon": 144.572217},
-        {"name": "Bacchus Marsh", "lat": -37.687517, "lon": 144.436857},
-        {"name": "Ballan", "lat": -37.6043, "lon": 144.225443},
-        {"name": "Ballarat", "lat": -37.55879, "lon": 143.859452},
-        {"name": "Wendouree", "lat": -37.539713, "lon": 143.820062}
+        {"name": "Sunshine", "lat": -37.781, "lon": 144.832, "minutes": 13},
+        {"name": "Ardeer", "lat": -37.783063, "lon": 144.802193, "minutes": 17},
+        {"name": "Deer Park", "lat": -37.77776, "lon": 144.772307, "minutes": 20},
+        {"name": "Caroline Springs", "lat": -37.766144, "lon": 144.735748, "minutes": 24},
+        {"name": "Rockbank", "lat": -37.729258, "lon": 144.65063, "minutes": 29},
+        {"name": "Cobblebank", "lat": -37.712542, "lon": 144.604103, "minutes": 33},
+        {"name": "Melton", "lat": -37.703362, "lon": 144.572217, "minutes": 37},
+        {"name": "Bacchus Marsh", "lat": -37.687517, "lon": 144.436857, "minutes": 45},
+        {"name": "Ballan", "lat": -37.6043, "lon": 144.225443, "minutes": 63},
+        {"name": "Ballarat", "lat": -37.55879, "lon": 143.859452, "minutes": 89},
+        {"name": "Wendouree", "lat": -37.539713, "lon": 143.820062, "minutes": 96}
       ]
     },
     {
       "name": "Ararat line",
       "stops": [
-        {"name": "Wendouree", "lat": -37.539713, "lon": 143.820062},
-        {"name": "Beaufort", "lat": -37.427875, "lon": 143.382233},
-        {"name": "Ararat", "lat": -37.282202, "lon": 142.936912}
+        {"name": "Wendouree", "lat": -37.539713, "lon": 143.820062, "minutes": 96},
+        {"name": "Beaufort", "lat": -37.427875, "lon": 143.382233, "minutes": 130},
+        {"name": "Ararat", "lat": -37.282202, "lon": 142.936912, "minutes": 165}
       ]
     },
     {
       "name": "Geelong line",
       "stops": [
-        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691},
-        {"name": "Footscray", "lat": -37.798, "lon": 144.899},
-        {"name": "Sunshine", "lat": -37.781, "lon": 144.832},
-        {"name": "Ardeer", "lat": -37.783063, "lon": 144.802193},
-        {"name": "Deer Park", "lat": -37.77776, "lon": 144.772307},
-        {"name": "Tarneit", "lat": -37.832169, "lon": 144.694716},
-        {"name": "Wyndham Vale", "lat": -37.872884, "lon": 144.608734},
-        {"name": "Little River", "lat": -37.962928, "lon": 144.498485},
-        {"name": "Lara", "lat": -38.022428, "lon": 144.414402},
-        {"name": "Corio", "lat": -38.072835, "lon": 144.37977},
-        {"name": "North Shore", "lat": -38.098373, "lon": 144.365323},
-        {"name": "North Geelong", "lat": -38.122836, "lon": 144.352277},
-        {"name": "Geelong", "lat": -38.144241, "lon": 144.354992}
+        {"name": "Southern Cross", "lat": -37.818245, "lon": 144.951691, "minutes": 0},
+        {"name": "Footscray", "lat": -37.798, "lon": 144.899, "minutes": 8},
+        {"name": "Sunshine", "lat": -37.781, "lon": 144.832, "minutes": 13},
+        {"name": "Ardeer", "lat": -37.783063, "lon": 144.802193, "minutes": 17},
+        {"name": "Deer Park", "lat": -37.77776, "lon": 144.772307, "minutes": 20},
+        {"name": "Tarneit", "lat": -37.832169, "lon": 144.694716, "minutes": 28},
+        {"name": "Wyndham Vale", "lat": -37.872884, "lon": 144.608734, "minutes": 35},
+        {"name": "Little River", "lat": -37.962928, "lon": 144.498485, "minutes": 43},
+        {"name": "Lara", "lat": -38.022428, "lon": 144.414402, "minutes": 49},
+        {"name": "Corio", "lat": -38.072835, "lon": 144.37977, "minutes": 53},
+        {"name": "North Shore", "lat": -38.098373, "lon": 144.365323, "minutes": 57},
+        {"name": "North Geelong", "lat": -38.122836, "lon": 144.352277, "minutes": 60},
+        {"name": "Geelong", "lat": -38.144241, "lon": 144.354992, "minutes": 64}
       ]
     }
   ]

@@ -4,19 +4,20 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 
-const lineColors = [
-  'red',
-  'blue',
-  'green',
-  'purple',
-  'orange',
-  'darkorange',
-  'cyan',
-  'magenta',
-  'lime',
-  'brown',
-  'navy'
-];
+
+
+function getCircleColour(minutes) {
+  if (minutes <= 30) {
+    return '#4C9A6A'; // muted green
+  } else if (minutes <= 60) {
+    return '#D6B656'; // muted yellow
+  } else if (minutes <= 90) {
+    return '#C97A3D'; // muted orange
+  } else {
+    return '#A84A4A'; // muted red
+  }
+}
+
 
 fetch("lines.json")
   .then(res => res.json())
@@ -25,18 +26,9 @@ fetch("lines.json")
     const legend = document.getElementById("legend");
 
     data.vline_lines.forEach((line, index) => {
-      const color = lineColors[index];
       const latlngs = [];
 
-      // Legend entry
-      const legendItem = document.createElement("div");
-      legendItem.className = "legend-item";
-      legendItem.innerHTML = `
-        <div class="legend-color" style="background:${color}"></div>
-        ${line.name}
-      `;
-      legend.appendChild(legendItem);
-
+        // Stops
       line.stops.forEach(stop => {
         const latlng = [stop.lat, stop.lon];
         latlngs.push(latlng);
@@ -44,10 +36,11 @@ fetch("lines.json")
 
         // Small filled marker
         L.circleMarker(latlng, {
-          radius: 5,
-          color: color,
-          fillColor: color,
-          fillOpacity: 1
+          radius: 7,
+          weight: 1,
+          color: '#fff',
+          fillColor: getCircleColour(stop.minutes),
+          fillOpacity: 2,
         })
         .bindPopup(`<b>${stop.name}</b>/${line.name}
             <br>
@@ -58,8 +51,10 @@ fetch("lines.json")
 
       // Line
       L.polyline(latlngs, {
-        color: color,
-        weight: 4
+        color: '#4a6fa5',
+        weight: 4,
+        opacity:0.9
+
       }).addTo(map);
     });
 

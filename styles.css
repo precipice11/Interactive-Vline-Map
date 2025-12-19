@@ -25,33 +25,46 @@ html, body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
-/* Legend overlay (bottom left) */
 #legend {
   position: absolute;
-  bottom: 20px;
-  left: 20px;
-  z-index: 1000;
-
+  bottom: 30px;
+  left: 30px;
   background: rgba(255, 255, 255, 0.95);
-  padding: 12px;
-  border-radius: 6px;
-
-  font-family: system-ui, sans-serif;
-  font-size: 14px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 13px;
+  color: #333;
   line-height: 1.4;
+  z-index: 1000;
 }
 
-/* Legend row */
+.legend-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
 .legend-item {
   display: flex;
   align-items: center;
   margin-bottom: 6px;
 }
 
-/* Color square */
-.legend-color {
-  width: 14px;
-  height: 14px;
-  margin-right: 8px;
-  border-radius: 3px;
+.legend-item:last-child {
+  margin-bottom: 0;
 }
+
+.legend-circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 8px;
+  border: 1px solid #fff;
+}
+
+/* Muted colours */
+.legend-circle.green  { background: #4C9A6A; }
+.legend-circle.yellow { background: #D6B656; }
+.legend-circle.orange { background: #C97A3D; }
+.legend-circle.red    { background: #A84A4A; }
